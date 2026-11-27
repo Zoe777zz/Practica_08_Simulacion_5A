@@ -1,8 +1,6 @@
 # Practica 08 - Generacion de variables aleatorias por Transformada Inversa
 
-**Asignatura:** Simulacion | **Ciclo:** 5 | **Lenguajes:** Python y Java | **Sistema:** Ubuntu Linux
-
-Proyecto de la Guia APE Nro. 008 (19 y 20 de noviembre de 2026). Genera 10 000 valores uniformes U(0,1), aplica la transformada inversa de la distribucion exponencial y compara los resultados con sus medias y varianzas teoricas para **lambda = 0.5, 1.0 y 2.0**.
+Genera 10 000 valores uniformes U(0,1), aplica la transformada inversa de la distribucion exponencial y compara los resultados con sus medias y varianzas teoricas para **lambda = 0.5, 1.0 y 2.0**.
 
 Se utiliza el mismo generador LCG de 32 bits y la **semilla 2026** en Python y Java, lo que permite comprobar que ambos lenguajes produzcan la misma secuencia y resultados practicamente iguales. Las figuras se generan con Python; ambas implementaciones producen CSV.
 
@@ -161,55 +159,3 @@ Los histogramas muestran un comportamiento aproximado a la distribucion teorica;
 
 **Archivos principales:** `resultados/python/estadisticas.csv`, `resultados/java/estadisticas.csv`, `resultados/comparacion.txt`, `resultados/graficas/*.png`.
 
-## 8. Publicar esta practica en TU GitHub para luego clonarla
-
-Estos comandos se usan **una sola vez en tu computadora**, desde la carpeta del proyecto. Antes, crea en GitHub un repositorio vacio llamado `Practica_08_Transformada_Inversa` **sin README ni .gitignore adicionales**, porque ambos ya estan incluidos:
-
-```bash
-cd ~/Documentos/Practica_08_Transformada_Inversa
-git init
-git add .
-git commit -m "Practica 08 - Transformada inversa Python y Java"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/Practica_08_Transformada_Inversa.git
-git push -u origin main
-```
-
-Sustituye `TU_USUARIO` por tu nombre de usuario en GitHub. Es posible que GitHub solicite autenticacion por navegador, SSH o token; no uses tu contrasena de cuenta como contrasena de Git por HTTPS. Si Git indica `Please tell me who you are`, configura tu nombre y tu correo de Git localmente antes de repetir el `commit`:
-
-```bash
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu-correo@ejemplo.com"
-```
-
-Cuando el repositorio ya este publicado, **el profesor o cualquier colaborador podra usar los comandos de clonacion del apartado 2**.
-
-Para subir cambios posteriores:
-
-```bash
-git add .
-git commit -m "Actualiza resultados y documentacion"
-git push
-```
-
-Para obtener cambios en otra computadora, dentro del repositorio clonado:
-
-```bash
-git pull
-```
-
-## 9. Problemas frecuentes en Ubuntu
-
-- **`No module named matplotlib` o `pandas`:** activa `source .venv/bin/activate` e instala `python -m pip install -r requirements.txt`.
-- **`externally-managed-environment`:** crea y usa `.venv`; no instales globalmente.
-- **`javac: command not found`:** ejecuta `sudo apt install -y openjdk-17-jdk`.
-- **`Could not find or load main class Main`:** desde la raiz, recompila con `javac -encoding UTF-8 -d build java/Main.java java/modelo/*.java java/controlador/*.java java/vista/*.java` y ejecuta `java -cp build Main 10000 2026 resultados/java`.
-- **`No such file or directory`:** verifica `pwd`; todos los comandos se ejecutan desde la carpeta principal.
-- **`Permission denied` al ejecutar el script:** usa `bash scripts/ejecutar_todo.sh`.
-- **`git clone: repository not found`:** reemplaza `TU_USUARIO` y confirma que tu repositorio existe y tienes permiso.
-
-## 10. Procedencia y honestidad academica
-
-Adaptado a los pasos y parametros de la **Guia de Actividades Practico-Experimentales Nro. 008** (UNL, Simulacion, 19 y 20 de noviembre de 2026). Para hacer los resultados reproducibles, esta implementacion incorpora una semilla fija 2026 y un LCG comun, decisiones de implementacion adicionales que no aparecen como parametros obligatorios en la guia. Los valores y figuras se generan ejecutando el codigo, no se inventan.
-
-El informe Word se entrega por separado; esta version reorganiza el codigo y los nombres de archivos sin cambiar los resultados numericos.
