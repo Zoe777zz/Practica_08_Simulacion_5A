@@ -1,0 +1,13 @@
+muestras.csv | indice | diferencia maxima: 0.000e+00 | OK
+muestras.csv | u | diferencia maxima: 7.660e-17 | OK
+muestras.csv | x_lambda_0_5 | diferencia maxima: 1.110e-16 | OK
+muestras.csv | x_lambda_1_0 | diferencia maxima: 1.110e-16 | OK
+muestras.csv | x_lambda_2_0 | diferencia maxima: 1.110e-16 | OK
+estadisticas.csv | lambda | diferencia maxima: 0.000e+00 | OK
+estadisticas.csv | n | diferencia maxima: 0.000e+00 | OK
+estadisticas.csv | media_teorica | diferencia maxima: 0.000e+00 | OK
+estadisticas.csv | media_experimental | diferencia maxima: 1.332e-15 | OK
+estadisticas.csv | varianza_teorica | diferencia maxima: 0.000e+00 | OK
+estadisticas.csv | varianza_experimental | diferencia maxima: 3.553e-15 | OK
+estadisticas.csv | error_media_pct | diferencia maxima: 4.441e-14 | OK
+estadisticas.csv | error_varianza_pct | diferencia maxima: 1.663e-13 | OK
